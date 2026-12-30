@@ -20,6 +20,8 @@
 ### Reference guides & profiles
 - **s0cm0nkey's Security Reference Guide** — [s0cm0nkey.gitbook.io](https://s0cm0nkey.gitbook.io) — huge linked index: Cyber Intelligence; Red/Offensive Ops (Recon & Scanning, Exploitation, Post-Exploitation, Attacking Active Directory, Lateral Movement, Password Attacks, Web App Hacking, Red/Purple Teaming, Physical, Wireless, Social Engineering).
 - GitHub profiles to follow: **[Cryillic](https://github.com/Cryillic)**, **[s0cm0nkey](https://github.com/s0cm0nkey)**.
+- **[RWX.GG OSCP notes](https://gitlab.com/rwx.gg/oscp)** (rwxrob) — OSCP study notes/knowledge base.
+- **[Ultimate Cybersecurity Master Guide](https://codeberg.org/PNWComputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE)** — broad knowledge base; use its red-team / offensive sections (blue-team/IT parts are out of scope here).
 
 ### Certification roadmap *(from the course image)*
 - **Web track:** eJPT → eWPT → eWPTXv2 → **AWAE / OSWE**

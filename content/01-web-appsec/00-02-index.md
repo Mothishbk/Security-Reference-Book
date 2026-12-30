@@ -35,7 +35,9 @@ Full topic list for Stream 01 — 41 topics across 10 parts. Every row links to 
 | WEB-RT-03 | [AD, OSCP & certification path](#web-rt-03) | 10 Stages · `[RedTeam]` |
 | WEB-REF-01 | [References & external sources](#web-ref-01) | References |
 | — | [Tag legend & colour system](#web-tags) | Start |
+| — | [Navigate by purpose (what to read for what)](#web-navigate) | Start |
 | WEB-MTH-01 | [Universal testing method, recon & pentest workflow](#web-mth-01) | 2 · Methodology |
+| WEB-WSTG-01 | [OWASP WSTG v4.2 — full checklist](#web-wstg-01) | 2 · Methodology |
 | WEB-MTH-02 | [The Hacking Phases — Web-App → Root (Field Book)](#web-mth-02) | 2 · Methodology |
 | WEB-INJ-01 | [SQL Injection](#web-inj-01) | 3 · Injection |
 | WEB-INJ-02 | [NoSQL Injection](#web-inj-02) | 3 · Injection |
@@ -64,6 +66,10 @@ Full topic list for Stream 01 — 41 topics across 10 parts. Every row links to 
 | WEB-IAM-03 | [Access Control & IDOR](#web-iam-03) | 6 · Identity & Access |
 | WEB-IAM-04 | [JWT](#web-iam-04) | 6 · Identity & Access |
 | WEB-IAM-05 | [GraphQL API](#web-iam-05) | 6 · Identity & Access |
+| WEB-API-01 | [OWASP API Security Top 10 (2023)](#web-api-01) | API Security `[API]` |
+| WEB-API-02 | [API recon & testing methodology](#web-api-02) | API Security `[API]` |
+| WEB-API-03 | [BOLA & BFLA (object & function authz)](#web-api-03) | API Security `[API]` |
+| WEB-API-04 | [API data, resources & inventory](#web-api-04) | API Security `[API]` |
 | WEB-LOG-01 | [Business Logic](#web-log-01) | 7 · Logic & Emerging |
 | WEB-LOG-02 | [Race Conditions](#web-log-02) | 7 · Logic & Emerging |
 | WEB-LOG-07 | [Mishandling exceptional conditions (truncation)](#web-log-07) | 7 · Logic & Emerging |

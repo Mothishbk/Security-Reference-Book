@@ -12,18 +12,18 @@
 | Source | What you do |
 |---|---|
 | **[crt.sh](https://crt.sh)** | certificate-transparency logs → `%25.target.com` for subdomains |
-| **VirusTotal** | search the domain → **Details → Relations** tab for subdomains/resolutions |
+| **[VirusTotal](https://www.virustotal.com/gui/home/search)** | search the domain → **Details → Relations** tab for subdomains/resolutions |
 | **Google** | `site:target.com` (and `-site:www.target.com` to surface others) |
 | **GitHub** | search `"*.target.com"` (and org repos) for hostnames in code/config |
 | **Archive.org** (Wayback) | pull historical URLs — then confirm each page still exists |
 | **[Sublist3r](https://github.com/aboul3la/Sublist3r)** | multi-source subdomain enumeration (`sublist3r -d target.com`) |
-| **knockpy** | subdomain brute/enumeration (`knockpy target.com`) |
+| **[knockpy](https://github.com/guelfoweb/knockpy)** | subdomain brute/enumeration (`knockpy target.com`) |
 | **[amass](https://github.com/owasp-amass/amass)** | deep multi-source enum (`amass enum -d target.com`) — see Stage 2 |
 
 ### GitHub & dork recon
 - **GitHub dorking** → hunt leaked secrets/hostnames; automate with **[GitDorker](https://github.com/obheda12/GitDorker)** *(your note flags it as possibly dated — still useful; also watch recent "GitHub dorks bug bounty" videos)*.
 - **Google dorking** → see [WEB-BAS-03](#web-bas-03) for operators.
-- **Open cloud buckets** → look for exposed **S3 / Azure / GCP** buckets (search the org name + bucket patterns).
+- **Open cloud buckets** → look for exposed **S3 / GCS / Azure / Firebase** buckets (search the org name + bucket patterns). Method guide: [Everything about cloud-bucket hacking](https://medium.com/@anas-nady/everything-about-cloud-bucket-hacking-s3-gcs-azure-firebase-c027e9441ff9).
 
 ### Fingerprint & triage helpers
 - **[OWASP favicon database](https://archive.owasp.org/index.php/OWASP_favicon_database)** — map a site's favicon hash to the framework/product behind it.

@@ -19,7 +19,7 @@
 - **[Viralmaniar/BigBountyRecon](https://github.com/Viralmaniar/BigBountyRecon)** — 58+ dorks/lookups per target.
 - **[m0chan/BugBounty](https://github.com/m0chan/BugBounty)** — bug-bounty methodology & notes.
 - **[reddelexc/hackerone-reports](https://github.com/reddelexc/hackerone-reports)** — curated HackerOne disclosure reports (the source for "read 3–5 reports a day").
-- **[aboul3la/Sublist3r](https://github.com/aboul3la/Sublist3r)** · **[owasp-amass/amass](https://github.com/owasp-amass/amass)** — subdomain enumeration.
+- **[aboul3la/Sublist3r](https://github.com/aboul3la/Sublist3r)** · **[owasp-amass/amass](https://github.com/owasp-amass/amass)** · **[guelfoweb/knockpy](https://github.com/guelfoweb/knockpy)** — subdomain enumeration.
 - **[beurtschipper/Depix](https://github.com/beurtschipper/Depix)** (original) · **[ilila/DepixForTest](https://github.com/ilila/DepixForTest)** — recover text from pixelated screenshots.
 - **[sensepost/ruler](https://github.com/sensepost/ruler)** · **[Orange-Cyberdefense/ocd-mindmaps](https://github.com/Orange-Cyberdefense/ocd-mindmaps)** · **[0xsyr0/OSCP](https://github.com/0xsyr0/OSCP)** — OSCP/AD.
 - **[muckitymuck/OSCP-Study-Guide](https://github.com/muckitymuck/OSCP-Study-Guide)** · **[attackdebris/kerberos_enum_userlists](https://github.com/attackdebris/kerberos_enum_userlists)** — OSCP / AD study.
@@ -27,8 +27,10 @@
 ### Reference sites & platforms
 - **[HackTricks](https://book.hacktricks.xyz)** (doc wrote `hacktricks.io`) — how-to-test reference.
 - **[s0cm0nkey's Security Reference Guide](https://s0cm0nkey.gitbook.io)** — linked offensive-security index.
-- **[crt.sh](https://crt.sh)** · **[OWASP favicon database](https://archive.owasp.org/index.php/OWASP_favicon_database)** · **[pagespeed.web.dev](https://pagespeed.web.dev/)** — recon helpers.
-- **[Exploit-DB](https://www.exploit-db.com)** · **[Vulners](https://vulners.com)** — exploit/CVE lookup.
+- **[crt.sh](https://crt.sh)** · **[VirusTotal](https://www.virustotal.com/gui/home/search)** · **[OWASP favicon database](https://archive.owasp.org/index.php/OWASP_favicon_database)** · **[pagespeed.web.dev](https://pagespeed.web.dev/)** — recon helpers.
+- **[Exploit-DB](https://www.exploit-db.com)** ([Google Hacking DB](https://www.exploit-db.com/google-hacking-database) · [Shellcodes](https://www.exploit-db.com/shellcodes)) · **[Vulners](https://vulners.com)** — exploit/CVE/dork/shellcode lookup.
+- **[OWASP WSTG v4.2](https://owasp.org/www-project-web-security-testing-guide/)** — the testing standard; full checklist in-book at [WSTG v4.2 checklist](#web-wstg-01).
+- **[Cloud-bucket hacking guide](https://medium.com/@anas-nady/everything-about-cloud-bucket-hacking-s3-gcs-azure-firebase-c027e9441ff9)** (S3/GCS/Azure/Firebase).
 - **[OpenBugBounty](https://www.openbugbounty.org)** · **[Zerocopter](https://www.zerocopter.com)** — disclosure/bug-bounty platforms.
 - **OWASP bWAPP** (itsecgames.com) — deliberately vulnerable practice app.
 - **inteltechniques.com/tools** (Bazzell) · **[osintframework.com](https://osintframework.com)** — OSINT launchpads (also in [Stage 1](#web-eh-01)).
@@ -40,6 +42,11 @@
 - **Jason Haddix** — "Bug Bounty OSINT" methodology.
 - **[NahamSec](https://www.youtube.com/@NahamSec)** · **[The XSS Rat](https://www.youtube.com/@theXSSrat)** (IDOR playbook) · **[cyberbugscybersecure](https://www.youtube.com/@cyberbugscybersecure)**.
 - GitHub profiles: **[Cryillic](https://github.com/Cryillic)**, **[s0cm0nkey](https://github.com/s0cm0nkey)**, **[reddelexc](https://github.com/reddelexc)** (see hackerone-reports above).
+
+### Broader external guides & knowledge bases
+Large third-party study resources — use for going broader/deeper; not merged into this book (they're wide-ranging and separately maintained).
+- **Ultimate Cybersecurity Master Guide** — Pacific NW Computers — [codeberg.org/PNWComputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE](https://codeberg.org/PNWComputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE). A red/blue/purple-team practitioner knowledge base (1,300+ wiki pages). For this book's scope use its **red-team / offensive and web** sections; its blue-team, IT and crypto-theory material is out of scope here.
+- **RWX.GG — OSCP notes** (rwxrob) — [gitlab.com/rwx.gg/oscp](https://gitlab.com/rwx.gg/oscp). OSCP study notes / knowledge base from the rwxrob.live stream — complements the [OSCP path](#web-rt-03).
 
 ### Secure-DNS note (personal, non-methodology)
 - **Comodo Secure DNS** — Primary `8.26.56.26`, Secondary `8.20.247.20`.

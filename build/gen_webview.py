@@ -119,6 +119,7 @@ def md2html(md):
 def fam_of(pid):
     m = re.match(r'web-([a-z]+)', pid or '')
     k = m.group(1) if m else ''
+    if k == 'api': return 'iam'
     return k if k in ('inj', 'srv', 'cli', 'iam', 'log') else 'core'
 
 def plain(md):

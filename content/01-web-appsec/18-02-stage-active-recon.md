@@ -10,8 +10,8 @@
 | **[dnsrecon](https://github.com/darkoperator/dnsrecon) / dnsenum / [fierce](https://github.com/mschwager/fierce)** | `FREE` `CLI` | brute-force & enumerate DNS/subdomains | `dnsrecon -d target.com` |
 | **[Sublist3r](https://github.com/aboul3la/Sublist3r) / [amass](https://github.com/owasp-amass/amass)** | `FREE` `CLI` | subdomain discovery from many sources | `amass enum -d target.com` |
 | **[crt.sh](https://crt.sh)** | `FREE` | subdomains via TLS-certificate transparency logs | browse `crt.sh/?q=%25.target.com` |
-| **VirusTotal** | `FREE` | passive subdomains/resolutions | search the domain → **Details → Relations** |
-| **knockpy** | `FREE` `CLI` | subdomain brute/enumeration | `knockpy target.com` |
+| **[VirusTotal](https://www.virustotal.com/gui/home/search)** | `FREE` | passive subdomains/resolutions | search the domain → **Details → Relations** |
+| **[knockpy](https://github.com/guelfoweb/knockpy)** | `FREE` `CLI` | subdomain brute/enumeration | `knockpy target.com` |
 | **Archive.org** (Wayback) | `FREE` | historical URLs & endpoints | pull old paths, then confirm each still exists |
 | **GitHub search** | `FREE` | hostnames/secrets in code | search `"*.target.com"` and the org's repos |
 | **[Netcraft](https://www.netcraft.com)** | `FREE` | site history, hosting, tech, uptime | site report for `target.com` |

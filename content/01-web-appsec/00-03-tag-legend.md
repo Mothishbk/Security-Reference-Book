@@ -8,10 +8,11 @@ The book uses two colour systems. **Tags** (rounded uppercase pills) mark *where
 |---|---|---|---|
 | <span class="tag">`[BugBounty]`</span> | green | web **bug-bounty** methodology | the BB pages inside [Methodology, Recon & Bug Bounty](#web-part-2) — recon, per-target workflow, disclosure, IDOR playbook, practice |
 | <span class="tag">`[RedTeam]`</span> | crimson | **network / AD / OSCP** (red-team) depth, not web-app | the RT pages inside the [10-Stage arsenal](#web-part-18) — scanning cookbook, Blue walkthrough, AD/OSCP/certs |
+| <span class="tag">`[API]`</span> | teal | **API security** (OWASP API Security Top 10) | the [API Security](#web-part-65) part — Top 10, recon, BOLA/BFLA, data/resources |
 | <span class="tag">`[ToolArsenal]`</span> | indigo | the **10-stage** tool arsenal (web + network + red-team) | [Part · 10 Stages](#web-part-18) — Stage 1–10 pages |
 | <span class="tag">`[AdvWebPentestChecklist]`</span> | indigo | imported from the **Advanced Web App Pentest Checklist** (Notion) | [Testing by Functionality](#web-part-25), [Technology](#web-part-27), [Payload bank](#web-part-98) |
 
-> **Quick rule:** green = web bug-bounty · crimson = red-team/network · indigo = arsenal/imported reference. Full source list for all of them is in [References](#web-ref-01).
+> **Quick rule:** green = web bug-bounty · crimson = red-team/network · teal = API security · indigo = arsenal/imported reference. Full source list for all of them is in [References](#web-ref-01).
 
 ### Family colours — the page spine & nav dot
 Match the sticky-board scheme ([SRB sticky board](#web-hunt-01) uses the same five):
